@@ -1,3 +1,5 @@
+![CraftLab AI cover with Marlon Ferreira’s name](assets/1-craftlab-cover.png)
+
 # Hi, I’m Marlon Ferreira
 
 I build open-source tools for AI workflows and desktop apps.
